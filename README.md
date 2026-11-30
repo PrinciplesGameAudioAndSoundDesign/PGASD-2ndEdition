@@ -2,6 +2,10 @@
 
 This repository features the supporting project for the 2nd edition of "Principles of Game Audio and Sound Design," by [Jean-Luc Sinclair](https://college.berklee.edu/faculty/jean-luc-sinclair) and [David Cardona](https://linktr.ee/dcbapc), published by [Routledge](https://www.routledge.com/).
 
+<img src="./images/PGASD_2ed_BookCover.jpg"
+     alt="Cover of Principles of Game Audio and Sound Design, 2nd Edition"
+     width="300">
+
 You may find the book's main website . Errata and addenda are available on the book's companion website, which you may find [here](https://principlesgameaudioandsounddesign.github.io).
 
 We will continue to update the content of this repo and recommend that you pull regularly, ensuring access to the most up to date version of the project, including addended code examples, updates for future Unity versions, more robust scenes, and new audio files for the examples.
